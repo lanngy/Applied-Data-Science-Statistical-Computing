@@ -4,7 +4,7 @@ This repository contains academic projects focusing on statistical simulations a
 
 1. Metropolis-Hastings Algorithm (Simulation)Tools: Python (NumPy, Matplotlib), R (Base R)We simulated a hiker exploring a mountain defined by the function $f(x)=0.5 e^{-|x|}$.Methodology: 10,000 steps simulation to generate random samples following a specific distribution.Key Finding: Convergence (R-hat < 1.05) was achieved with step sizes above 0.1. Small step sizes led to poor exploration.
 
-2.Visualizations: Includes Histograms and Kernel Density Estimation (KDE) to compare samples against the true distribution.2. Flight Delay & Diversion Analysis (1987–1996)Tools: SQL (SQLite), Python (pandas, sklearn), R (tidyverse, caret)
+2. Visualizations: Includes Histograms and Kernel Density Estimation (KDE) to compare samples against the true distribution.2. Flight Delay & Diversion Analysis (1987–1996)Tools: SQL (SQLite), Python (pandas, sklearn), R (tidyverse, caret)
 
 2a. Optimal Flight TimesGoal: Identify patterns to minimize arrival and departure delays.Results: Across a decade of data, early morning flights (before 8:00 AM) on Saturdays or midweek (Tuesday/Thursday) were consistently the most punctual.Technical Note: Analysis was performed using SQL queries for data aggregation and then visualized in Python/R.
 
