@@ -1,0 +1,173 @@
+library(dplyr)
+
+df_1987 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1987.csv")
+
+df_1987 %>%
+  filter(!is.na(ArrDelay) & !is.na(DepDelay)) %>%
+  mutate(
+    Hour = floor(DepTime / 100),
+    Minute = DepTime %% 100
+  ) %>%
+  group_by(DayOfWeek, DepTime) %>%
+  summarize(
+    avg_ArrDelay = mean(ArrDelay, na.rm = TRUE),
+    avg_DepDelay = mean(DepDelay, na.rm = TRUE)
+  ) %>%
+  arrange(avg_ArrDelay, avg_DepDelay)
+
+library(dplyr)
+
+df_1988 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1988.csv")
+
+df_1988 %>%
+  filter(!is.na(ArrDelay) & !is.na(DepDelay)) %>%
+  mutate(
+    Hour = floor(DepTime / 100),
+    Minute = DepTime %% 100
+  ) %>%
+  group_by(DayOfWeek, DepTime) %>%
+  summarize(
+    avg_ArrDelay = mean(ArrDelay, na.rm = TRUE),
+    avg_DepDelay = mean(DepDelay, na.rm = TRUE)
+  ) %>%
+  arrange(avg_ArrDelay, avg_DepDelay)
+  
+
+library(dplyr)
+
+df_1989 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1989.csv")
+
+df_1989 %>%
+  filter(!is.na(ArrDelay) & !is.na(DepDelay)) %>%
+  mutate(
+    Hour = floor(DepTime / 100),
+    Minute = DepTime %% 100
+  ) %>%
+  group_by(DayOfWeek, DepTime) %>%
+  summarize(
+    avg_ArrDelay = mean(ArrDelay, na.rm = TRUE),
+    avg_DepDelay = mean(DepDelay, na.rm = TRUE)
+  ) %>%
+  arrange(avg_ArrDelay, avg_DepDelay)
+  
+  library(dplyr)
+
+df_1990 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1990.csv")
+
+df_1990 %>%
+  filter(!is.na(ArrDelay) & !is.na(DepDelay)) %>%
+  mutate(
+    Hour = floor(DepTime / 100),
+    Minute = DepTime %% 100
+  ) %>%
+  group_by(DayOfWeek, DepTime) %>%
+  summarize(
+    avg_ArrDelay = mean(ArrDelay, na.rm = TRUE),
+    avg_DepDelay = mean(DepDelay, na.rm = TRUE)
+  ) %>%
+  arrange(avg_ArrDelay, avg_DepDelay)
+  
+library(dplyr)
+
+df_1991 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1991.csv")
+
+df_1991 %>%
+  filter(!is.na(ArrDelay) & !is.na(DepDelay)) %>%
+  mutate(
+    Hour = floor(DepTime / 100),
+    Minute = DepTime %% 100
+  ) %>%
+  group_by(DayOfWeek, DepTime) %>%
+  summarize(
+    avg_ArrDelay = mean(ArrDelay, na.rm = TRUE),
+    avg_DepDelay = mean(DepDelay, na.rm = TRUE)
+  ) %>%
+  arrange(avg_ArrDelay, avg_DepDelay)
+  
+  library(dplyr)
+
+df_1992 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1992.csv")
+
+df_1992 %>%
+  filter(!is.na(ArrDelay) & !is.na(DepDelay)) %>%
+  mutate(
+    Hour = floor(DepTime / 100),
+    Minute = DepTime %% 100
+  ) %>%
+  group_by(DayOfWeek, DepTime) %>%
+  summarize(
+    avg_ArrDelay = mean(ArrDelay, na.rm = TRUE),
+    avg_DepDelay = mean(DepDelay, na.rm = TRUE)
+  ) %>%
+  arrange(avg_ArrDelay, avg_DepDelay)
+  
+  library(dplyr)
+
+df_1993 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1993.csv")
+
+df_1993 %>%
+  filter(!is.na(ArrDelay) & !is.na(DepDelay)) %>%
+  mutate(
+    Hour = floor(DepTime / 100),
+    Minute = DepTime %% 100
+  ) %>%
+  group_by(DayOfWeek, DepTime) %>%
+  summarize(
+    avg_ArrDelay = mean(ArrDelay, na.rm = TRUE),
+    avg_DepDelay = mean(DepDelay, na.rm = TRUE)
+  ) %>%
+  arrange(avg_ArrDelay, avg_DepDelay)
+  
+  library(dplyr)
+
+df_1994 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1994.csv")
+
+df_1994 %>%
+  filter(!is.na(ArrDelay) & !is.na(DepDelay)) %>%
+  mutate(
+    Hour = floor(DepTime / 100),
+    Minute = DepTime %% 100
+  ) %>%
+  group_by(DayOfWeek, DepTime) %>%
+  summarize(
+    avg_ArrDelay = mean(ArrDelay, na.rm = TRUE),
+    avg_DepDelay = mean(DepDelay, na.rm = TRUE)
+  ) %>%
+  arrange(avg_ArrDelay, avg_DepDelay)
+  
+  library(dplyr)
+
+df_1995 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1995.csv")
+
+df_1995 %>%
+  filter(!is.na(ArrDelay) & !is.na(DepDelay)) %>%
+  mutate(
+    Hour = floor(DepTime / 100),
+    Minute = DepTime %% 100
+  ) %>%
+  group_by(DayOfWeek, DepTime) %>%
+  summarize(
+    avg_ArrDelay = mean(ArrDelay, na.rm = TRUE),
+    avg_DepDelay = mean(DepDelay, na.rm = TRUE)
+  ) %>%
+  arrange(avg_ArrDelay, avg_DepDelay)
+  
+  library(dplyr)
+
+df_1996 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1996.csv")
+
+df_1996 %>%
+  filter(!is.na(ArrDelay) & !is.na(DepDelay)) %>%
+  mutate(
+    Hour = floor(DepTime / 100),
+    Minute = DepTime %% 100
+  ) %>%
+  group_by(DayOfWeek, DepTime) %>%
+  summarize(
+    avg_ArrDelay = mean(ArrDelay, na.rm = TRUE),
+    avg_DepDelay = mean(DepDelay, na.rm = TRUE)
+  ) %>%
+  arrange(avg_ArrDelay, avg_DepDelay)
+  
+  
+ 

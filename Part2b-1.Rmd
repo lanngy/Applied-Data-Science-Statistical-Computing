@@ -1,0 +1,176 @@
+---
+output:
+  pdf_document: default
+  html_document: default
+---
+library(dplyr)
+
+# Process for 1987
+df_1987 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1987.csv")
+result_1987 <- df_1987 %>%
+  filter(Cancelled == 0 & Diverted == 0 & !is.na(ArrDelay) & !is.na(LateAircraftDelay) & !is.na(WeatherDelay)) %>%
+  group_by(Year) %>%
+  summarize(
+    Year = first(Year),
+    "Number of Flights" = n(),
+    "Technical Delays (min)" = round(mean(LateAircraftDelay, na.rm = TRUE), 2),
+    "Weather Delays (min)" = round(mean(WeatherDelay, na.rm = TRUE), 2),
+    "Average Total Delay (min)" = round(mean(ArrDelay, na.rm = TRUE), 2),
+    "Percentage of Technical Delays (%)" = round((mean(LateAircraftDelay, na.rm = TRUE) * 100) / mean(ArrDelay, na.rm = TRUE), 2)
+  ) %>%
+  arrange(Year)
+
+print(result_1987)
+
+# Process for 1988
+df_1988 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1988.csv")
+result_1988 <- df_1988 %>%
+  filter(Cancelled == 0 & Diverted == 0 & !is.na(ArrDelay) & !is.na(LateAircraftDelay) & !is.na(WeatherDelay)) %>%
+  group_by(Year) %>%
+  summarize(
+    Year = first(Year),
+    "Number of Flights" = n(),
+    "Technical Delays (min)" = round(mean(LateAircraftDelay, na.rm = TRUE), 2),
+    "Weather Delays (min)" = round(mean(WeatherDelay, na.rm = TRUE), 2),
+    "Average Total Delay (min)" = round(mean(ArrDelay, na.rm = TRUE), 2),
+    "Percentage of Technical Delays (%)" = round((mean(LateAircraftDelay, na.rm = TRUE) * 100) / mean(ArrDelay, na.rm = TRUE), 2)
+  ) %>%
+  arrange(Year)
+
+print(result_1988)
+
+# Process for 1989
+df_1989 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1989.csv")
+result_1989 <- df_1989 %>%
+  filter(Cancelled == 0 & Diverted == 0 & !is.na(ArrDelay) & !is.na(LateAircraftDelay) & !is.na(WeatherDelay)) %>%
+  group_by(Year) %>%
+  summarize(
+    Year = first(Year),
+    "Number of Flights" = n(),
+    "Technical Delays (min)" = round(mean(LateAircraftDelay, na.rm = TRUE), 2),
+    "Weather Delays (min)" = round(mean(WeatherDelay, na.rm = TRUE), 2),
+    "Average Total Delay (min)" = round(mean(ArrDelay, na.rm = TRUE), 2),
+    "Percentage of Technical Delays (%)" = round((mean(LateAircraftDelay, na.rm = TRUE) * 100) / mean(ArrDelay, na.rm = TRUE), 2)
+  ) %>%
+  arrange(Year)
+
+print(result_1989)
+
+# Process for 1990
+df_1990 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1990.csv")
+result_1990 <- df_1990 %>%
+  filter(Cancelled == 0 & Diverted == 0 & !is.na(ArrDelay) & !is.na(LateAircraftDelay) & !is.na(WeatherDelay)) %>%
+  group_by(Year) %>%
+  summarize(
+    Year = first(Year),
+    "Number of Flights" = n(),
+    "Technical Delays (min)" = round(mean(LateAircraftDelay, na.rm = TRUE), 2),
+    "Weather Delays (min)" = round(mean(WeatherDelay, na.rm = TRUE), 2),
+    "Average Total Delay (min)" = round(mean(ArrDelay, na.rm = TRUE), 2),
+    "Percentage of Technical Delays (%)" = round((mean(LateAircraftDelay, na.rm = TRUE) * 100) / mean(ArrDelay, na.rm = TRUE), 2)
+  ) %>%
+  arrange(Year)
+
+print(result_1990)
+
+# Process for 1991
+df_1991 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1991.csv")
+result_1991 <- df_1991 %>%
+  filter(Cancelled == 0 & Diverted == 0 & !is.na(ArrDelay) & !is.na(LateAircraftDelay) & !is.na(WeatherDelay)) %>%
+  group_by(Year) %>%
+  summarize(
+    Year = first(Year),
+    "Number of Flights" = n(),
+    "Technical Delays (min)" = round(mean(LateAircraftDelay, na.rm = TRUE), 2),
+    "Weather Delays (min)" = round(mean(WeatherDelay, na.rm = TRUE), 2),
+    "Average Total Delay (min)" = round(mean(ArrDelay, na.rm = TRUE), 2),
+    "Percentage of Technical Delays (%)" = round((mean(LateAircraftDelay, na.rm = TRUE) * 100) / mean(ArrDelay, na.rm = TRUE), 2)
+  ) %>%
+  arrange(Year)
+
+print(result_1991)
+
+# Process for 1992
+df_1992 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1992.csv")
+result_1992 <- df_1992 %>%
+  filter(Cancelled == 0 & Diverted == 0 & !is.na(ArrDelay) & !is.na(LateAircraftDelay) & !is.na(WeatherDelay)) %>%
+  group_by(Year) %>%
+  summarize(
+    Year = first(Year),
+    "Number of Flights" = n(),
+    "Technical Delays (min)" = round(mean(LateAircraftDelay, na.rm = TRUE), 2),
+    "Weather Delays (min)" = round(mean(WeatherDelay, na.rm = TRUE), 2),
+    "Average Total Delay (min)" = round(mean(ArrDelay, na.rm = TRUE), 2),
+    "Percentage of Technical Delays (%)" = round((mean(LateAircraftDelay, na.rm = TRUE) * 100) / mean(ArrDelay, na.rm = TRUE), 2)
+  ) %>%
+  arrange(Year)
+
+print(result_1992)
+
+# Process for 1993
+df_1993 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1993.csv")
+result_1993 <- df_1993 %>%
+  filter(Cancelled == 0 & Diverted == 0 & !is.na(ArrDelay) & !is.na(LateAircraftDelay) & !is.na(WeatherDelay)) %>%
+  group_by(Year) %>%
+  summarize(
+    Year = first(Year),
+    "Number of Flights" = n(),
+    "Technical Delays (min)" = round(mean(LateAircraftDelay, na.rm = TRUE), 2),
+    "Weather Delays (min)" = round(mean(WeatherDelay, na.rm = TRUE), 2),
+    "Average Total Delay (min)" = round(mean(ArrDelay, na.rm = TRUE), 2),
+    "Percentage of Technical Delays (%)" = round((mean(LateAircraftDelay, na.rm = TRUE) * 100) / mean(ArrDelay, na.rm = TRUE), 2)
+  ) %>%
+  arrange(Year)
+
+print(result_1993)
+
+# Process for 1994
+df_1994 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1994.csv")
+result_1994 <- df_1994 %>%
+  filter(Cancelled == 0 & Diverted == 0 & !is.na(ArrDelay) & !is.na(LateAircraftDelay) & !is.na(WeatherDelay)) %>%
+  group_by(Year) %>%
+  summarize(
+    Year = first(Year),
+    "Number of Flights" = n(),
+    "Technical Delays (min)" = round(mean(LateAircraftDelay, na.rm = TRUE), 2),
+    "Weather Delays (min)" = round(mean(WeatherDelay, na.rm = TRUE), 2),
+    "Average Total Delay (min)" = round(mean(ArrDelay, na.rm = TRUE), 2),
+    "Percentage of Technical Delays (%)" = round((mean(LateAircraftDelay, na.rm = TRUE) * 100) / mean(ArrDelay, na.rm = TRUE), 2)
+  ) %>%
+  arrange(Year)
+
+print(result_1994)
+
+# Process for 1995
+df_1995 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1995.csv")
+result_1995 <- df_1995 %>%
+  filter(Cancelled == 0 & Diverted == 0 & !is.na(ArrDelay) & !is.na(LateAircraftDelay) & !is.na(WeatherDelay)) %>%
+  group_by(Year) %>%
+  summarize(
+    Year = first(Year),
+    "Number of Flights" = n(),
+    "Technical Delays (min)" = round(mean(LateAircraftDelay, na.rm = TRUE), 2),
+    "Weather Delays (min)" = round(mean(WeatherDelay, na.rm = TRUE), 2),
+    "Average Total Delay (min)" = round(mean(ArrDelay, na.rm = TRUE), 2),
+    "Percentage of Technical Delays (%)" = round((mean(LateAircraftDelay, na.rm = TRUE) * 100) / mean(ArrDelay, na.rm = TRUE), 2)
+  ) %>%
+  arrange(Year)
+
+print(result_1995)
+
+# Process for 1996
+df_1996 <- read.csv("C:\\Users\\user\\OneDrive\\Dokumente\\Unidoc\\coursework\\1996.csv")
+result_1996 <- df_1996 %>%
+  filter(Cancelled == 0 & Diverted == 0 & !is.na(ArrDelay) & !is.na(LateAircraftDelay) & !is.na(WeatherDelay)) %>%
+  group_by(Year) %>%
+  summarize(
+    Year = first(Year),
+    "Number of Flights" = n(),
+    "Technical Delays (min)" = round(mean(LateAircraftDelay, na.rm = TRUE), 2),
+    "Weather Delays (min)" = round(mean(WeatherDelay, na.rm = TRUE), 2),
+    "Average Total Delay (min)" = round(mean(ArrDelay, na.rm = TRUE), 2),
+    "Percentage of Technical Delays (%)" = round((mean(LateAircraftDelay, na.rm = TRUE) * 100) / mean(ArrDelay, na.rm = TRUE), 2)
+  ) %>%
+  arrange(Year)
+
+print(result_1996)

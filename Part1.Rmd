@@ -1,0 +1,44 @@
+f <- function(x) {
+  0.5 * exp(-abs(x))
+}
+
+metropolis_hastings <- function(N, s, x0) {
+  samples <- numeric(N + 1)
+  samples[1] <- x0
+  for (i in 1:N) {
+    x_star <- rnorm(1, samples[i], s)
+    r <- f(x_star) / f(samples[i])
+    u <- runif(1)
+    if (u < r) {
+      samples[i + 1] <- x_star
+    } else {
+      samples[i + 1] <- samples[i]
+    }
+  }
+  return(samples)
+}
+
+N <- 10000
+s <- 1
+x0 <- 0
+samples <- metropolis_hastings(N, s, x0)
+
+hist(samples, breaks = 50, freq = FALSE, main = paste("Metropolis-Hastings Algorithm (N=", N, ", s=", s, ", x0=", x0, ")"), xlab = "x")
+lines(density(samples), col = "red")
+x <- seq(-5, 5, length.out = 100)
+lines(x, f(x), col = "blue")
+
+mean_samples <- mean(samples)
+sd_samples <- sd(samples)
+cat("Sample mean:", mean_samples, "\n")
+cat("Standard deviation:", sd_samples, "\n")
+
+compute_r_hat <- function(N = 2000, s = 0.001, J = 4) {
+  chains <- replicate(J, metropolis_hastings(N, s, x0 = runif(1, -1, 1)))
+  M <- apply(chains, 2, mean)
+  V <- apply(chains, 2, var)
+  W <- mean(V)
+  B <- var(M)
+  R_hat <- sqrt((B + W) / W)
+  return(R_hat)
+}
